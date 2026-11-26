@@ -1,0 +1,138 @@
+.form {
+  width: 100%;
+  max-width: 850px;
+  padding: clamp(18px, 4vw, 36px);
+  border: 1px solid #344239;
+  border-radius: 18px;
+  background: #111915;
+  color: #edf5ef;
+  overflow-wrap: anywhere;
+}
+.intro {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 22px;
+}
+.intro svg,
+.form a {
+  color: #98f5af;
+}
+.form h2 {
+  font-size: 1.6rem;
+  line-height: 1.2;
+  margin: 0;
+}
+.form p,
+.form small {
+  color: #becac1;
+  font-size: 0.9rem;
+}
+.form p {
+  margin: 0.6em 0 1em;
+}
+.fields {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.fields label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+.fields input:not([type="checkbox"]),
+.fields textarea {
+  font: inherit;
+  color: #f4f8f5;
+  background: #0b110e;
+  border: 1px solid #425147;
+  border-radius: 8px;
+  padding: 10px;
+  width: 100%;
+  box-sizing: border-box;
+  color-scheme: dark;
+}
+.fields .wide,
+.fields .check {
+  grid-column: 1/-1;
+}
+.fields .check {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 10px;
+  font-weight: 400;
+}
+.check input {
+  accent-color: #9af5ac;
+  margin: 3px 0;
+}
+.fields .file {
+  position: relative;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  border: 1px dashed #526b59;
+  border-radius: 12px;
+  background: #15221a;
+  min-height: 125px;
+  cursor: pointer;
+  padding: 10px;
+}
+.file svg {
+  color: #98f5af;
+}
+.fields .file input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.file:focus-within {
+  outline: 2px solid #98f5af;
+}
+.form button {
+  background: #a0f3ae;
+  color: #112116;
+  border: none;
+  border-radius: 8px;
+  padding: 11px 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.form button:disabled {
+  opacity: 0.5;
+}
+.form a {
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.form .error {
+  color: #ffb7ac;
+}
+@media (max-width: 580px) {
+  .fields {
+    grid-template-columns: 1fr;
+  }
+}
+.blockers {
+  padding: 12px 15px;
+  margin-bottom: 14px;
+  border: 1px solid #425147;
+  border-radius: 8px;
+}
+.blockers ul {
+  padding-left: 18px;
+  margin: 0 0 8px;
+}
+.blockers a {
+  margin: 0;
+}

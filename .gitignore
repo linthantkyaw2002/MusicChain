@@ -1,0 +1,12 @@
+node_modules
+.next
+.next-prod
+.env
+.env.local
+contracts/cache
+contracts/artifacts
+*.tsbuildinfo
+.DS_Store
+.musicchain/
+test-results/
+playwright-report/
